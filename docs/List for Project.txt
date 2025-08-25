@@ -1,0 +1,15 @@
+1.ระบบ Login / Register
+    - Role 
+        - Teacher
+        - Student
+        - Admin
+
+2. Community Page
+    - Feed (Main)
+    - Account Page
+        - Post 
+        - Score chart (private)
+
+3. Score Chart 
+    - Input Data
+    - Output Chart 

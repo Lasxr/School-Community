@@ -1,0 +1,19 @@
+school-community/
+│
+├── backend/              # กลุ่ม Back-end
+│   ├── app.py            # main Flask/FastAPI/Django
+│   ├── requirements.txt  # library ที่ต้องใช้
+│   ├── models/           # DB models (User, Post, Grade)
+│   ├── routes/           # API endpoints
+│   ├── database.py       # connect DB
+│   └── tests/            # unit test
+│
+├── frontend/             # กลุ่ม Front-end
+│   ├── index.html        # หน้าแรก
+│   ├── community.html    # หน้าโพสต์
+│   ├── dashboard.html    # หน้าวิเคราะห์ผลการเรียน
+│   ├── js/               # script JS (เรียก API)
+│   └── css/              # styling
+│
+├── docs/                 # เก็บแผนงาน, ER Diagram, API Spec
+└── README.md             # อธิบายโปรเจค
